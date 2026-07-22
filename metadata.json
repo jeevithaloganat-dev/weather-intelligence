@@ -1,0 +1,6 @@
+{
+  "name": "Weather Intelligence",
+  "description": "Comprehensive real-time weather forecasts, 7-day outlooks, interactive charts, and intelligent weather recommendations powered by Open-Meteo.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
